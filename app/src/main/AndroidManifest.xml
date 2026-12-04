@@ -2,6 +2,7 @@
 
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
 
     <application
         android:label="Welcome"
@@ -28,6 +29,10 @@
 
         <service
             android:name=".WelcomeService"
+            android:exported="false" />
+
+        <service
+            android:name=".ListenService"
             android:exported="false" />
 
     </application>
